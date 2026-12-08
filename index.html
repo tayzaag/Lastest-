@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9e4df">
+  <meta name="description" content="Wedding invitation of Tayzar & Hsulae — 1 January 2027, Lake Hub, Mandalay.">
+  <title>Tayzar &amp; Hsulae — Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Tayzar <span>&amp;</span> Hsulae</a>
+    <nav aria-label="Main navigation">
+      <a href="#invitation">Invitation</a>
+      <a href="#details">Details</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Wedding invitation cover">
+      <img src="assets/page-1.jpg" alt="Closed pink wedding invitation envelope" class="page-art envelope-closed">
+      <img src="assets/page-2.jpg" alt="The pink envelope opened to reveal the wedding invitation" class="page-art envelope-open" aria-hidden="true">
+      <div class="wax-seal" aria-hidden="true"><span>T</span><i>&amp;</i><span>H</span></div>
+      <button class="open-invite" id="openInvite" type="button" aria-label="Open the wedding invitation">
+        <span>Tap to open</span>
+      </button>
+      <div class="hero-hint">A little invitation, a lifetime of love</div>
+    </section>
+
+    <audio id="weddingMusic" src="assets/beautiful-in-white.mp3" preload="none" loop></audio>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span aria-hidden="true">♫</span> Play music
+    </button>
+
+    <section class="invite-page" id="invitation" aria-label="Wedding announcement">
+      <img src="assets/page-2.jpg" alt="Tayzar and Hsulae wedding announcement in an open pink envelope" class="page-art">
+    </section>
+
+    <section class="details-page" id="details" aria-label="Wedding date and countdown">
+      <img src="assets/page-3.jpg" alt="Wedding announcement: 1 January 2027 at Lake Hub Mandalay" class="page-art">
+      <div class="countdown" aria-live="off">
+        <div><strong id="days">---</strong><span>Days</span></div>
+        <div><strong id="hours">--</strong><span>Hours</span></div>
+        <div><strong id="minutes">--</strong><span>Mins</span></div>
+        <div><strong id="seconds">--</strong><span>Secs</span></div>
+      </div>
+    </section>
+
+    <section class="location-page" aria-label="Wedding venue">
+      <img src="assets/page-4.jpg" alt="Join us at Lake Hub Cafe and Restaurant in Mandalay" class="page-art">
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Lake+Hub+Cafe+%26+Restaurant+Mandalay" target="_blank" rel="noopener">Open venue in Google Maps</a>
+    </section>
+
+    <section class="gallery" id="gallery" aria-label="Wedding photo gallery">
+      <img src="assets/page-5.jpg" alt="Wedding portrait photographs" loading="lazy">
+      <img src="assets/page-6.jpg" alt="Wedding photographs in the mountains" loading="lazy">
+      <img src="assets/page-7.jpg" alt="Outdoor couple photographs" loading="lazy">
+    </section>
+
+    <section class="thanks" aria-label="Thank you">
+      <img src="assets/page-8.jpg" alt="Thank you for coming" class="page-art" loading="lazy">
+    </section>
+  </main>
+
+  <footer>Made with love · Tayzar &amp; Hsulae · 01.01.2027</footer>
+  <script src="script.js"></script>
+</body>
+</html>
